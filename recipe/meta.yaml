@@ -1,5 +1,5 @@
 {% set name = "pywapor" %}
-{% set version = "3.7.6" %}
+{% set version = "4.0.0" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pywapor-{{ version }}.tar.gz
-  sha256: 2e817afb6d9c6a1a2ad88b7317d6a0b2626cc8559df25ded917ff354ea449617
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pywapor-{{ version }}.tar.gz
+  sha256: b37f9d500b49951d66e7ea7e362e231c4e6543e5941485eb08a82bdb13ede92a
 
 build:
   noarch: python
